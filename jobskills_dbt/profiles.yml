@@ -1,0 +1,11 @@
+jobskills_dbt:
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      user: jobskills
+      password: jobskills
+      port: 5432
+      dbname: jobskills
+      schema: public
+  target: dev
