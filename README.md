@@ -179,4 +179,5 @@ pip install "protobuf<4,>=3.20.0"
 ---
 
 ## Licence
-MIT (ou à définir).
+MIT
+
